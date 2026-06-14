@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Kumushoy Academy | Rasmiy video darsliklar</title>
+    <!-- Google Fonts & Font Awesome -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="site-header">
+    <div class="container header-inner">
+        <!-- BREND + LOGOTIP (Kumushoy Academy) -->
+        <div class="brand">
+            <div class="logo-icon">
+                <i class="fas fa-chalkboard-user"></i>
+            </div>
+            <div class="brand-text">
+                <h1>Kumushoy Academy</h1>
+                <p id="brandSubtext">✨ Video darsliklar markazi</p>
+            </div>
+        </div>
+        <div class="nav-links">
+            <a href="#" data-nav="home" class="active">🏠 <span data-i18n="nav_home">Bosh sahifa</span></a>
+            <a href="#" data-nav="courses">📚 <span data-i18n="nav_courses">Kurslar</span></a>
+            <a href="#" data-nav="about">👩‍🏫 <span data-i18n="nav_about">Men haqimda</span></a>
+            <a href="#" data-nav="contact">📞 <span data-i18n="nav_contact">Aloqa</span></a>
+        </div>
+        <div class="lang-switch">
+            <button class="lang-btn" data-lang="uz">UZ</button>
+            <button class="lang-btn" data-lang="ru">RU</button>
+            <button class="lang-btn" data-lang="en">EN</button>
+        </div>
+    </div>
+</div>
+
+<main class="container" id="mainContent">
+    <!-- Hero section (Dinamik til) -->
+    <div class="hero">
+        <h2 id="heroTitle">Kumushoy bilan <br> professional video darsliklar</h2>
+        <p id="heroDesc">O‘zbek, Rus va Ingliz tillarida sifatli darslar. Tajribali murabbiy — videokurslar orqali zamonaviy kasblarni o‘rganing.</p>
+        <button class="btn-primary" id="exploreBtn"><i class="fas fa-play-circle"></i> <span data-i18n="hero_btn">Kurslarni ko‘rish</span></button>
+    </div>
+
+    <!-- Kurslar bo'limi -->
+    <h2 class="section-title" id="coursesTitle">🎥 Video darsliklar</h2>
+    <div class="courses-grid" id="coursesGrid"></div>
+
+    <!-- About + Contact -->
+    <div id="aboutContactArea">
+        <div class="about-section" id="aboutBlock">
+            <div class="about-text">
+                <h3 id="aboutName">✨ Kumushoy — dasturlash va dizayn mentor</h3>
+                <p id="aboutBio">Men Kumushoy, 6 yillik IT sohasida tajribaga ega mutaxassis. 5000+ o‘quvchilarga onlayn va offlayn dars bergan. Mening video darsliklarim orqali siz web dasturlash, mobil ilovalar va zamonaviy dizaynni o‘zlashtirasiz. Har bir kurs amaliy misollar va real loyihalar bilan to‘ldirilgan.</p>
+                <div style="margin-top: 16px;"><i class="fas fa-award"></i> <span id="certText">Sertifikat va qo‘llab-quvvatlash</span></div>
+            </div>
+            <div class="contact-form">
+                <h4 id="contactTitle">📩 Savol yoki taklif</h4>
+                <input type="text" id="contactName" placeholder="Ismingiz" data-i18n-placeholder="form_name">
+                <input type="email" id="contactEmail" placeholder="Email" data-i18n-placeholder="form_email">
+                <textarea rows="3" id="contactMsg" placeholder="Xabaringiz..." data-i18n-placeholder="form_msg"></textarea>
+                <button class="btn-primary" id="sendContactBtn" style="width:100%; margin-top:8px"><span data-i18n="send_btn">Yuborish</span></button>
+            </div>
+        </div>
+    </div>
+</main>
+<footer>
+    <p>© 2025 Kumushoy Academy — barcha videodarslar mualliflik huquqi bilan himoyalangan.</p>
+    <p><i class="fas fa-globe"></i> 3 til qo‘llab-quvvatlanadi: O‘zbek, Русский, English</p>
+</footer>
+
+<!-- Xarid qilish uchun modal -->
+<div id="purchaseModal" class="modal">
+    <div class="modal-card">
+        <span class="close-modal" id="closeModalBtn">&times;</span>
+        <h3 id="modalTitle">📘 Kursni xarid qilish</h3>
+        <p id="modalCourseName" style="font-weight:bold; margin:12px 0"></p>
+        <input type="text" id="buyerName" placeholder="Ism sharif" style="width:100%; padding:10px; margin:8px 0; border-radius: 40px; border:1px solid #e2d4c6;">
+        <input type="email" id="buyerEmail" placeholder="Email manzil" style="width:100%; padding:10px; margin:8px 0; border-radius: 40px;">
+        <button id="confirmPurchaseBtn" class="btn-primary" style="width:100%;"><span data-i18n="confirm_buy">Sotib olish</span></button>
+        <p style="font-size:12px; margin-top:12px;"><i class="fas fa-lock"></i> <span data-i18n="demo_info">Demo rejim: xarid simulyatsiyasi</span></p>
+    </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
